@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>İletişim – Marea Beach Café</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script type="module" src="js/iletisim.js"></script>
+</head>
+<body>
+<header class="ust-cubuk"><a class="logo" href="index.html">marea<span>.</span></a><button class="nav-ac" type="button" aria-expanded="false">☰ Sayfalar</button><nav class="ana-nav" aria-label="Ana gezinme"><a href="index.html">Ana Sayfa</a><a href="menu.html">Menü (<span class="sepet-adedi">0</span>)</a><a href="hakkimizda.html">Hakkımızda</a><a class="aktif" href="iletisim.html">İletişim</a></nav><button class="tema-dugmesi" type="button">Koyu tema</button></header>
+<main class="kapsayici sayfa-ust">
+<section class="sayfa-baslik"><p class="ust-etiket">BİZE ULAŞIN</p><h1>Masanız hazır olsun.</h1><p>Bir sahil molası için yerinizi ayırtın.</p></section>
+<div class="iletisim-grid"><section class="iletisim-bilgileri"><h2>İletişim</h2><p><strong>Adres</strong><br>Oba Mahallesi, Sahil Yolu, Alanya / Antalya</p><p><strong>Telefon</strong><br><a href="tel:+902425550123">0242 555 01 23</a></p><p><strong>E-posta</strong><br><a href="mailto:merhaba@mareacafe.example">merhaba@mareacafe.example</a></p><p><strong>Çalışma saatleri</strong><br>Her gün 08.00–23.00</p></section>
+<section class="form-karti"><h2>Masa ayırt</h2><div id="form-hatalari" class="form-hatalari" aria-live="polite"></div><form id="rezervasyon-formu">
+<div class="form-alani"><label for="ad-soyad">Ad Soyad</label><input id="ad-soyad" name="adSoyad" type="text" required></div>
+<div class="form-alani"><label for="eposta">E-posta</label><input id="eposta" name="eposta" type="email" required></div>
+<div class="form-alani"><label for="tarih">Tarih</label><input id="tarih" name="tarih" type="date" required></div>
+<div class="form-alani"><label for="kisi-sayisi">Kişi sayısı</label><input id="kisi-sayisi" name="kisiSayisi" type="number" min="1" max="12" required></div>
+<div class="form-alani"><label for="not">Not <span class="ikincil-metin">(isteğe bağlı)</span></label><textarea id="not" name="not" rows="4" maxlength="200"></textarea><p id="not-sayaci" class="not-sayaci">0 / 200</p></div>
+<div class="form-alani onay-alani"><input id="onay" name="onay" type="checkbox" required><label for="onay">Kişisel verilerimin rezervasyon için kullanılmasını kabul ediyorum.</label></div>
+<button class="dugme dugme-dolu tam-genislik" type="submit">Rezervasyon talebi gönder</button>
+</form><p id="form-basarisi" class="form-basarisi" aria-live="polite"></p>
+<div class="son-talepler"><h3>Son taleplerim</h3><div id="talep-listesi"></div></div>
+</section></div>
+</main>
+<footer class="alt-bilgi"><div><a class="logo logo-alt" href="index.html">marea<span>.</span></a><p>Keyifli molaların sahildeki adresi.</p></div><div><strong>Bizi ziyaret et</strong><p>Oba Mahallesi, Sahil Yolu, Alanya / Antalya</p><p>Her gün 08.00–23.00</p></div><p class="kimlik-satiri">Halil İbrahim Bozacı | 260053037 | Bilgisayar Programcılığı</p></footer>
+</body></html>
