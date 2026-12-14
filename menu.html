@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menü – Marea Beach Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/menu.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <a class="logo" href="index.html">marea<span>.</span></a>
+    <button class="nav-ac" type="button" aria-expanded="false">☰ Sayfalar</button>
+    <nav class="ana-nav" aria-label="Ana gezinme">
+      <a href="index.html">Ana Sayfa</a><a class="aktif" href="menu.html">Menü (<span class="sepet-adedi">0</span>)</a><a href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a>
+    </nav>
+    <button class="tema-dugmesi" type="button">Koyu tema</button>
+  </header>
+  <main class="kapsayici sayfa-ust">
+    <section class="sayfa-baslik"><p class="ust-etiket">LEZZETLİ BİR MOLA</p><h1>Menümüz</h1><p>Canın ne istiyorsa, Marea'da bir molası var.</p></section>
+    <div class="menu-duzen">
+      <section class="menu-liste-alani">
+        <div class="filtreler" id="kategori-filtreleri" aria-label="Kategori filtreleri"></div>
+        <button class="filtre-dugmesi vejetaryen-filtre" id="vejetaryen-filtre" type="button">Yalnızca vejetaryen</button>
+        <label class="arama-etiketi" for="urun-arama">Menüde ara</label>
+        <input class="arama-kutusu" id="urun-arama" type="search" placeholder="Örn. çikolata, latte...">
+        <p class="liste-ozeti" id="liste-ozeti" aria-live="polite"></p>
+        <div class="urun-grid" id="urun-listesi"></div>
+      </section>
+      <aside class="sepet-paneli">
+        <p class="ust-etiket">SİPARİŞİN</p><h2>Sepetim</h2>
+        <div id="sepet-listesi"></div>
+        <p class="sepet-uyari" id="sepet-uyari" aria-live="polite"></p>
+        <div class="sepet-alt"><p id="sepet-adet-toplam">0 ürün</p><strong id="sepet-tutar">0 TL</strong></div>
+        <button class="dugme dugme-cizgi tam-genislik" id="sepeti-bosalt" type="button">Sepeti boşalt</button>
+      </aside>
+    </div>
+  </main>
+  <footer class="alt-bilgi"><div><a class="logo logo-alt" href="index.html">marea<span>.</span></a><p>Keyifli molaların sahildeki adresi.</p></div><div><strong>Bizi ziyaret et</strong><p>Oba Mahallesi, Sahil Yolu, Alanya / Antalya</p><p>Her gün 08.00–23.00</p></div><p class="kimlik-satiri">Halil İbrahim Bozacı | 260053037 | Bilgisayar Programcılığı</p></footer>
+</body>
+</html>
