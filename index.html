@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alanya sahilinde Marea Beach Café. Kahve, tatlı ve deniz manzarası.">
+  <title>Marea Beach Café – Alanya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/anasayfa.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <a class="logo" href="index.html">marea<span>.</span></a>
+    <button class="nav-ac" type="button" aria-expanded="false" aria-label="Sayfaları aç">☰ Sayfalar</button>
+    <nav class="ana-nav" aria-label="Ana gezinme">
+      <a class="aktif" href="index.html">Ana Sayfa</a>
+      <a href="menu.html">Menü (<span class="sepet-adedi">0</span>)</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <button class="tema-dugmesi" type="button">Koyu tema</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-icerik">
+        <p class="ust-etiket">ALANYA · AKDENİZ KIYISI</p>
+        <h1>Denizin tadı,<br>kahvenin keyfi.</h1>
+        <p>Güne dalga sesleriyle başla, en güzel anlarına Marea'da yer aç.</p>
+        <div class="hero-dugmeler">
+          <a class="dugme dugme-dolu" href="menu.html">Menüyü incele</a>
+          <a class="dugme dugme-cizgi" href="iletisim.html">Masa ayırt</a>
+        </div>
+      </div>
+      <span class="hero-not">GOOD COFFEE · GOOD MOOD · SEA VIEW</span>
+    </section>
+    <section class="bolum kapsayici acilis-bolumu">
+      <div class="bolum-baslik">
+        <p class="ust-etiket">BUGÜN DE BEKLİYORUZ</p>
+        <h2>Güne güzel bir mola ver.</h2>
+        <p>Denize karşı taze kahve ve küçük mutluluklar.</p>
+        <p id="aciklik-rozeti" class="durum-rozeti">Açılış durumu kontrol ediliyor...</p>
+      </div>
+      <div class="neden-grid">
+        <article class="neden-karti"><span class="kart-simge">☕</span><h3>Özenle demlenen</h3><p>Her fincanda taze çekirdekler ve dengeli lezzet.</p></article>
+        <article class="neden-karti"><span class="kart-simge">🌊</span><h3>Denize karşı</h3><p>Akdeniz esintisiyle günün temposuna keyifli bir ara.</p></article>
+        <article class="neden-karti"><span class="kart-simge">🥐</span><h3>Her gün taze</h3><p>Tatlı ve atıştırmalıklarımızı keyifli molalar için hazırlıyoruz.</p></article>
+      </div>
+    </section>
+    <section class="bolum kapsayici onerilen-alan">
+      <div class="bolum-baslik satir-baslik"><div><p class="ust-etiket">ŞEFİN SEÇİMİ</p><h2>Günün önerisi</h2></div><button class="dugme dugme-cizgi" id="baska-oneri" type="button">Başka öner ↻</button></div>
+      <div id="gunun-onerisi" class="oneri-karti"></div>
+    </section>
+    <section class="bolum kapsayici">
+      <div class="bolum-baslik"><p class="ust-etiket">YENİ GELENLER</p><h2>Menüye yeni katılanlar</h2></div>
+      <div id="one-cikanlar" class="urun-grid urun-grid-kucuk"></div>
+    </section>
+  </main>
+  <footer class="alt-bilgi"><div><a class="logo logo-alt" href="index.html">marea<span>.</span></a><p>Keyifli molaların sahildeki adresi.</p></div><div><strong>Bizi ziyaret et</strong><p>Oba Mahallesi, Sahil Yolu, Alanya / Antalya</p><p>Her gün 08.00–23.00</p></div><p class="kimlik-satiri">Halil İbrahim Bozacı | 260053037 | Bilgisayar Programcılığı</p></footer>
+</body>
+</html>
