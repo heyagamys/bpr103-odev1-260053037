@@ -12,3 +12,94 @@
 @media (max-width:767px){.ust-cubuk{flex-wrap:wrap}.nav-ac{display:block;order:2}.tema-dugmesi{margin-left:auto;order:3}.ana-nav{display:none;order:4;width:100%;margin:0;flex-direction:column;gap:.2rem;padding:.5rem 0}.ana-nav.acik{display:flex}.ana-nav a{padding:.45rem}.hero{min-height:520px;position:relative}.hero-not{display:none}}
 @media (min-width:768px){.nav-ac{display:none}.ana-nav{display:flex}.urun-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.menu-duzen{grid-template-columns:minmax(0,2fr) minmax(260px,1fr)}.sepet-paneli{position:sticky;top:100px}.iletisim-grid{grid-template-columns:.8fr 1.2fr}.alt-bilgi{grid-template-columns:1fr 1fr}}
 @media (min-width:1024px){.urun-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.urun-grid-kucuk{grid-template-columns:repeat(4,minmax(0,1fr))}.bolum{padding:5rem 0}.sayfa-ust{padding-top:4rem}}
+/* 6. MOBIL KULLANIM IYILESTIRMELERI */
+
+/* Kucuk ekranlarda tasmalari onle */
+html {
+  overflow-x: hidden;
+}
+
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+/* Dokunmatik ekranlarda butonlari kolaylastir */
+.dugme,
+.filtre-dugmesi,
+.tema-dugmesi,
+.nav-ac {
+  min-height: 44px;
+}
+
+/* Mobil urun kartlari */
+@media (max-width: 599px) {
+  .kapsayici {
+    width: min(100% - 1.5rem, 1120px);
+  }
+
+  .bolum {
+    padding: 2.8rem 0;
+  }
+
+  .hero {
+    min-height: 460px;
+    padding: 2rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.2rem, 10vw, 3.5rem);
+  }
+
+  .hero-dugmeler {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-dugmeler .dugme {
+    width: 100%;
+  }
+
+  .satir-baslik {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .galeri-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .galeri-grid img {
+    height: 125px;
+  }
+
+  .urun-karti img {
+    height: 180px;
+  }
+
+  .sepet-paneli {
+    padding: 1rem;
+  }
+}
+
+/* Tablet ekran duzenlemesi */
+@media (min-width: 600px) and (max-width: 767px) {
+  .urun-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .galeri-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Hareket hassasiyeti olan kullanicilar */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
