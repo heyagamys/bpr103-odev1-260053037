@@ -1,6 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
-<rect width="800" height="600" fill="#e7c9ae"/><circle cx="650" cy="100" r="120" fill="#ffffff" opacity=".35"/>
-<path d="M0 430 Q180 350 360 430 T800 420 V600 H0Z" fill="#80513d" opacity=".18"/>
-<text x="400" y="270" text-anchor="middle" font-size="130" font-family="sans-serif">🍫</text>
-<text x="400" y="390" text-anchor="middle" font-size="46" font-family="sans-serif" fill="#24413d" font-weight="bold">Mocha</text>
-<text x="400" y="445" text-anchor="middle" font-size="25" font-family="sans-serif" fill="#355b55">Kahve & kakao</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#fff8ed"/><stop offset="1" stop-color="#d9c5a8"/></linearGradient><linearGradient id="drink" x2="0" y2="1"><stop stop-color="#9a5736"/><stop offset="1" stop-color="#4b2418"/></linearGradient><filter id="sh"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<ellipse cx="254" cy="415" rx="136" ry="19" fill="#9b8064" opacity=".22" filter="url(#sh)"/>
+<path d="M144 175h224l-20 220q-3 27-31 27H195q-28 0-31-27z" fill="url(#glass)" stroke="#bba486" stroke-width="8"/>
+<path d="M158 235h196l-13 154q-2 15-19 15H190q-17 0-19-15z" fill="url(#drink)"/>
+<path d="M160 235q98 22 192 0" fill="none" stroke="#d6a06c" stroke-width="12"/>
+<path d="M177 213q-14-48 34-52 19-36 54-8 40-28 59 11 40 6 23 49z" fill="#fff0dc" stroke="#d8c4a9" stroke-width="5"/>
+<path d="M207 200q25-27 50 0t49-2" fill="none" stroke="#7b3e26" stroke-width="9" stroke-linecap="round"/>
+<path d="M260 162l34-89" stroke="#b8a48d" stroke-width="12" stroke-linecap="round"/>
+<path d="M196 286l-9 89M230 276l-8 108M294 279l-8 105" stroke="#e6c6a2" stroke-width="7" opacity=".45" stroke-linecap="round"/>
+</svg>

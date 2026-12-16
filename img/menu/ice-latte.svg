@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><linearGradient id="latte" x2="0" y2="1"><stop stop-color="#e7c99f"/><stop offset=".5" stop-color="#f6e8d1"/><stop offset="1" stop-color="#c28b5c"/></linearGradient><linearGradient id="cup" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#d6c2a5" stop-opacity=".7"/></linearGradient><filter id="b"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<ellipse cx="252" cy="414" rx="120" ry="18" fill="#a58b70" opacity=".2" filter="url(#b)"/>
+<path d="M157 166h198l-19 236q-2 20-24 20H200q-22 0-24-20z" fill="url(#cup)" stroke="#bba68a" stroke-width="7"/>
+<path d="M174 220h164l-13 176H190z" fill="url(#latte)"/>
+<path d="M185 238l34 20-12 46-34-20zM251 230l39 17-14 48-39-18zM306 253l31 17-11 43-31-16z" fill="#fff5e7" opacity=".9" stroke="#d9c5a7" stroke-width="4"/>
+<path d="M158 163h198" stroke="#d4c0a2" stroke-width="12" stroke-linecap="round"/>
+<path d="M279 158l45-91" stroke="#a86d45" stroke-width="12" stroke-linecap="round"/>
+<path d="M184 321q78 23 152 0" fill="none" stroke="#fff" stroke-width="8" opacity=".5"/>
+<path d="M211 181q-12-14 0-27M265 180q-12-14 0-27" stroke="#d7aa7b" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>

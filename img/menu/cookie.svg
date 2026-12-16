@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><radialGradient id="dough"><stop stop-color="#f7d99f"/><stop offset="1" stop-color="#c9894e"/></radialGradient><filter id="sh"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<ellipse cx="254" cy="395" rx="146" ry="23" fill="#9c8268" opacity=".22" filter="url(#sh)"/>
+<path d="M112 304q-9-83 70-111 18-71 95-64 71-34 113 28 70 19 67 92 32 73-38 116-43 62-117 42-73 24-113-30-69 7-77-73z" fill="url(#dough)" stroke="#b77c48" stroke-width="9"/>
+<g fill="#63351f"><ellipse cx="184" cy="240" rx="17" ry="12" transform="rotate(-25 184 240)"/><ellipse cx="255" cy="204" rx="18" ry="13" transform="rotate(18 255 204)"/><ellipse cx="333" cy="244" rx="17" ry="12" transform="rotate(-15 333 244)"/><ellipse cx="215" cy="315" rx="19" ry="13" transform="rotate(20 215 315)"/><ellipse cx="300" cy="333" rx="17" ry="12" transform="rotate(-25 300 333)"/><ellipse cx="366" cy="306" rx="14" ry="11"/></g>
+<path d="M149 285q9-55 55-66M278 174q40-13 66 18M158 337q37 35 73 29" fill="none" stroke="#ffe6b8" stroke-width="11" stroke-linecap="round" opacity=".55"/>
+</svg>
