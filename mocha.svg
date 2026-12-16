@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
-<rect width="800" height="600" fill="#e7c9ae"/><circle cx="650" cy="100" r="120" fill="#ffffff" opacity=".35"/>
-<path d="M0 430 Q180 350 360 430 T800 420 V600 H0Z" fill="#80513d" opacity=".18"/>
-<text x="400" y="270" text-anchor="middle" font-size="130" font-family="sans-serif">🍫</text>
-<text x="400" y="390" text-anchor="middle" font-size="46" font-family="sans-serif" fill="#24413d" font-weight="bold">Mocha</text>
-<text x="400" y="445" text-anchor="middle" font-size="25" font-family="sans-serif" fill="#355b55">Kahve & kakao</text></svg>
